@@ -1,18 +1,6 @@
 [
  {
   "type": "video",
-  "titre": "Débat de l'entre-deux tour",
-  "lien": "https://www.youtube.com/watch?v=w33505EW-Y4",
-  "actif": true,
-  "description": "Cette vidéo, n'a pas été monter seule, c'étaient les débuts en montage donc Amateur : ça remonte vers 2017.",
-  "tags": [
-   "Journal",
-   "Irl"
-  ],
-  "client": ""
- },
- {
-  "type": "video",
   "titre": "JT Hector Berlioz",
   "lien": "https://www.youtube.com/watch?v=c1REQX_p3vc",
   "actif": true,
