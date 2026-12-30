@@ -21,5 +21,16 @@
    "Journal",
    "Irl"
   ]
+ },
+ {
+  "type": "video",
+  "titre": "Pub air-hibo",
+  "lien": "https://www.youtube.com/watch?v=G52LW26W8PY",
+  "actif": true,
+  "description": "Cette vidéo, n'a pas été monter seule, c'étaient les débuts en montage donc Amateur : ça remonte vers 2017.",
+  "tags": [
+   "Journal",
+   "Irl"
+  ]
  }
 ]
