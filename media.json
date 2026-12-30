@@ -56,5 +56,16 @@
   ],
   "client": "",
   "description": "Cette vidéo, n'a pas été monter seule, c'étaient les débuts en montage donc Amateur : ça remonte vers 2017."
+ },
+ {
+  "type": "video",
+  "titre": "les coulisses du collège \"Hector BERLIOZ\" #2",
+  "lien": "https://www.youtube.com/watch?v=q0EKkRU8ZsI",
+  "actif": true,
+  "description": "Cette vidéo, n'a pas été monter seule, c'étaient les débuts en montage donc Amateur : ça remonte vers 2017.",
+  "tags": [
+   "Journal",
+   "Irl"
+  ]
  }
 ]
