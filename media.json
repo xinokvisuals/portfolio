@@ -29,9 +29,10 @@
   "actif": true,
   "description": "Cette vidéo, n'a pas été monter seule, c'étaient les débuts en montage donc Amateur : ça remonte vers 2017.",
   "tags": [
-   "Journal",
+   "Pub",
    "Irl"
-  ]
+  ],
+  "client": ""
  },
  {
   "type": "video",
