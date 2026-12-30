@@ -13,7 +13,12 @@
     "Miniature": [],
     "Miniature A/B test": [],
     "Affiche": []
-   }
+   },
+   "sous": {
+    "": [],
+    "Miniature": []
+   },
+   "ordre": {}
   },
   {
    "nom": "Identité & stream",
@@ -24,7 +29,11 @@
     "Logo": [],
     "Bannière": [],
     "Pack overlay": []
-   }
+   },
+   "sous": {
+    "": []
+   },
+   "ordre": {}
   },
   {
    "nom": "Concept art",
