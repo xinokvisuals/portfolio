@@ -32,5 +32,16 @@
    "Journal",
    "Irl"
   ]
+ },
+ {
+  "type": "video",
+  "titre": "Questions pour un champignon — Club Vidéo du Collège Hector Berlioz",
+  "lien": "https://www.youtube.com/watch?v=faD9zEDrYDc&t=52s&pp=0gcJCfMIAYcqIYzv",
+  "actif": true,
+  "description": "Cette vidéo, n'a pas été monter seule, c'étaient les débuts en montage donc Amateur : ça remonte vers 2017.",
+  "tags": [
+   "Emission",
+   "Irl"
+  ]
  }
 ]
