@@ -67,5 +67,17 @@
    "Journal",
    "Irl"
   ]
+ },
+ {
+  "type": "video",
+  "titre": "CLIP GTA 5 #1",
+  "lien": "https://www.youtube.com/watch?v=Ryle6RmQ684",
+  "actif": true,
+  "description": "Cette vidéo a lancé ma carrière de monteur. là cette fois je faisais tout tout seul un rendu encore amateur. etant donné que j'ai commencé sur téléphone en 2017-2018",
+  "tags": [
+   "GTA",
+   "CLIP",
+   "MUSIC"
+  ]
  }
 ]
