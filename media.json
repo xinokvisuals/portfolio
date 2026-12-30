@@ -79,5 +79,16 @@
    "CLIP",
    "MUSIC"
   ]
+ },
+ {
+  "type": "video",
+  "titre": "",
+  "lien": "https://www.youtube.com/watch?v=Mjny7Z6Y7oE",
+  "actif": true,
+  "description": "Cette vidéo, c'était mon deuxième montage sur PC : je faisais tout tout seul donc un rendu assez amateur",
+  "tags": [
+   "FAQ",
+   "irl"
+  ]
  }
 ]
