@@ -47,13 +47,15 @@
  },
  {
   "type": "video",
-  "titre": "FR  Ignorer les liens de navigation luzinn      Image d'avatar  1of10 Historique Playlists À regarder plus tard  02rayane  42malek  A'HMD  A-YEON  A.C.S //Walter Dys  AaronGrooves  Abdul Manan Dynamics Plus Dans les coulisses du collège \"Hector BERLIOZ\" EP 1",
+  "titre": "les coulisses du collège \"Hector BERLIOZ\" EP 1",
   "lien": "https://www.youtube.com/watch?v=CyAPNjNNla8",
   "actif": true,
   "tags": [
    "Journal",
    "Irl"
-  ]
+  ],
+  "client": "",
+  "description": ""
  },
  {
   "type": "video",
